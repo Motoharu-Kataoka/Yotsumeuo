@@ -42,7 +42,7 @@ Yotsumeuo includes `cwebp` from libwebp (for WebP export) and the Geist and Lato
 
 ## Who makes it
 
-Motoharu KATAOKA · https://yotsumeuo.com
+Motoharu KATAOKA · https://yotsumeuo.com (opening on December 12, 2026)
 
 ## How to remove it
 

@@ -42,7 +42,7 @@ WebPの書き出しに使うlibwebpの`cwebp`と、GeistとLatoのフォント�
 
 ## 作者
 
-Motoharu KATAOKA · https://yotsumeuo.com/ja/
+Motoharu KATAOKA · https://yotsumeuo.com/ja/ （2026年12月12日に公開予定）
 
 ## アンインストール方法
 

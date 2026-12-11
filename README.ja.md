@@ -2,7 +2,7 @@
 
 GrasshopperのキャンバスにRhinoのビューを表示するプラグインです。専用のコンポーネントを置かずに、モデルの確認、視点の操作、Rhinoオブジェクトの選択とGumball操作、画像の書き出しができます。
 
-- 公式サイト：[https://yotsumeuo.com/ja/](https://yotsumeuo.com/ja/)
+- 公式サイト：[https://yotsumeuo.com/ja/](https://yotsumeuo.com/ja/)（2026年12月12日に公開予定）
 - English README：[README.md](./README.md)
 
 > このリポジトリではソースコードを公開していません。配布の案内と、不具合の報告・要望の窓口（Issues）として使います。
@@ -39,7 +39,7 @@ RhinoのPackage Managerからインストールします。
 4. インストール後、Rhinoを再起動します。
 5. Grasshopperを開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはGrasshopperのコンポーネントより手前（Front）に表示されます。
 
-最初の操作は、公式サイトの「はじめに」（[https://yotsumeuo.com/ja/getting-started/](https://yotsumeuo.com/ja/getting-started/)）と同梱の`QUICK_START_JA.txt`を参照してください。YotsumeuoはFood4Rhinoにも掲載する予定です。
+最初の操作は、Grasshopperの`Yotsumeuo → Get started`で開くチェックリストか、同梱の`QUICK_START_JA.txt`を参照してください。公式サイトの「はじめに」は2026年12月12日に公開予定です。YotsumeuoはFood4Rhinoにも掲載する予定です。
 
 ### アンインストール方法
 
@@ -75,7 +75,7 @@ Yotsumeuoは、利用者が操作しない限り、ネットワークへ情報�
 
 ### 利用条件（要約）
 
-以下は、同梱の`LICENSE.txt`に基づく要約です。正式な条件は、製品に同梱の`LICENSE.txt`と公式サイトの「利用条件」（[https://yotsumeuo.com/ja/terms/](https://yotsumeuo.com/ja/terms/)）で確認してください。
+以下は、同梱の`LICENSE.txt`に基づく要約です。正式な条件は、製品に同梱の`LICENSE.txt`か、同じ全文を載せた[TERMS.md](./TERMS.md)で確認してください。公式サイトの「利用条件」は2026年12月12日に公開予定です。
 
 - Yotsumeuoは無料で、個人・教育・業務・商用のいずれにも使えます。必要なRhinoなどのライセンスは、利用者が別途用意してください。
 - 法令で認められる場合を除き、販売や再配布はできません。自分の組織の端末へ業務や教育のために導入することは、再配布に当たりません。
