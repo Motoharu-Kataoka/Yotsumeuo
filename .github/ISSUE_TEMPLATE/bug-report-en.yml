@@ -1,0 +1,81 @@
+name: Bug report (English)
+description: Report unexpected behavior in Yotsumeuo.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public: anyone can read what you post. Do not include confidential models, private file paths, or personal information.
+        If you have Rhino open and prefer to fill in environment details automatically, you can also choose `Yotsumeuo → Feedback / report a bug…` in the Grasshopper menu bar.
+
+  - type: input
+    id: yotsumeuo-version
+    attributes:
+      label: Installed Yotsumeuo version
+      description: Installed version shown in Package Manager or in Yotsumeuo → Feedback / report a bug… in the Grasshopper menu bar.
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: rhino-version
+    attributes:
+      label: Rhino version and Service Release (SR)
+      description: Required minimum is Rhino 8 SR38 on Windows (x64). Check with the SystemInfo command in Rhino or in Yotsumeuo → Feedback / report a bug….
+      placeholder: "Example: Rhino 8 SR38"
+    validations:
+      required: true
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windows version and display scaling
+      description: Check Windows Settings → System → About and Display → Scale (helpful for UI issues).
+      placeholder: "Example: Windows 11 (x64), display scale shown in Windows Settings"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened
+      description: Describe what actually happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: Describe what you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps needed to reproduce the issue.
+      placeholder: |
+        1. Open Grasshopper with a small definition.
+        2. Use the preview shown on the canvas (for example, turn on Navigate and orbit).
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or minimal shareable example (optional)
+      description: Drag and drop screenshots or a .zip archive containing a minimal .gh file with no private data or third-party plug-ins (compress .gh into a .zip because GitHub does not accept raw .gh uploads).
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy-check
+    attributes:
+      label: Before submitting
+      options:
+        - label: I confirmed this report contains no confidential models, secrets, or personal information.
+          required: true

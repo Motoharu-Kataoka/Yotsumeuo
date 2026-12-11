@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Common checks and help (English)
+    url: "https://yotsumeuo.com/help/"
+    about: Check common problems and how to report issues via Yotsumeuo → Feedback / report a bug… in Grasshopper.
+  - name: よくある確認とヘルプ（日本語）
+    url: "https://yotsumeuo.com/ja/help/"
+    about: よくある確認事項と、GrasshopperのメニューバーにあるYotsumeuo → Feedback / report a bug…からの連絡手順を見られます。

@@ -1,0 +1,41 @@
+name: Feature request (English)
+description: Suggest an improvement or new capability for Yotsumeuo.
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This repository is public: anyone can read what you post. Do not include confidential models, secrets, or personal information.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What you want to do or what feels inconvenient
+      description: Describe the workflow or problem behind this request.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior
+      description: Describe how you would like Yotsumeuo to behave.
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context or screenshots (optional)
+      description: Add sketches, screenshots, or related details if helpful.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy-check
+    attributes:
+      label: Before submitting
+      options:
+        - label: I confirmed this post contains no confidential models, secrets, or personal information.
+          required: true

@@ -1,0 +1,81 @@
+name: 不具合の報告（日本語）
+description: Yotsumeuoの動作がおかしいときやエラーが出たときの報告。
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        このリポジトリは公開されています。書いた内容や添付ファイルは誰でも読めるため、非公開のモデル・個人情報・社外秘の情報（ファイルパスなど）は載せないでください。
+        Rhinoを開ける場合は、Grasshopperのメニューバーにある`Yotsumeuo → Feedback / report a bug…`も使えます（環境情報が自動で入ります）。
+
+  - type: input
+    id: yotsumeuo-version
+    attributes:
+      label: お使いのYotsumeuoのバージョン
+      description: 公開中の最新版ではなく、手元のPCにインストールされているバージョンを書いてください（Package ManagerのInstalledタブ、またはGrasshopperのメニューバーにあるYotsumeuo → Feedback / report a bug…で確認できます）。
+      placeholder: "例：1.0.0"
+    validations:
+      required: true
+
+  - type: input
+    id: rhino-version
+    attributes:
+      label: RhinoのバージョンとSR
+      description: 対応環境はWindows（x64）版のRhino 8 SR38以降です。Rhinoのコマンド欄でSystemInfoを実行するか、GrasshopperのYotsumeuo → Feedback / report a bug…の画面で確認できます。
+      placeholder: "例：Rhino 8 SR38"
+    validations:
+      required: true
+
+  - type: input
+    id: windows-version
+    attributes:
+      label: Windowsのバージョンと表示倍率
+      description: 設定 → システム → バージョン情報と、ディスプレイ → 拡大/縮小で確認できます（表示の不具合では特に役立ちます）。
+      placeholder: "例：Windows 11（x64）、設定画面に表示されている倍率"
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 起きたこと（実際の動作）
+      description: 実際に何が起きたかを書いてください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待していた動作
+      description: 本来どう動いてほしかったかを書いてください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: 再現手順
+      description: 同じ現象を起こすための最小の手順を書いてください。
+      placeholder: |
+        1. Grasshopperで小さな定義を開く。
+        2. キャンバスに表示されたプレビューで操作する（例：NavigateをONにして回転する）。
+        3. …
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: スクリーンショット・最小の再現例（任意）
+      description: スクリーンショットや、ほかのプラグイン・秘密情報を含まない最小の.ghファイルをZIPにして添付してください（GitHubでは.ghファイルをそのまま添付できません）。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy-check
+    attributes:
+      label: 送信前の確認
+      options:
+        - label: 非公開のモデル、認証情報、個人情報が含まれていないことを確認しました。
+          required: true

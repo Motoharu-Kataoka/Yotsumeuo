@@ -1,0 +1,41 @@
+name: 要望・改善の提案（日本語）
+description: Yotsumeuoへの機能追加や改善の提案。
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        このリポジトリは公開されています。書いた内容や添付ファイルは誰でも読めるため、非公開のモデル・個人情報・社外秘の情報（ファイルパスなど）は載せないでください。
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: やりたいこと・困っていること
+      description: どのような作業場面での要望かを書いてください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: こうなってほしい動作
+      description: 具体的な動作や設定の案があれば書いてください。
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: 補足・スクリーンショット（任意）
+      description: スクリーンショットや補足があればここに載せてください。
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy-check
+    attributes:
+      label: 送信前の確認
+      options:
+        - label: 非公開のモデル、認証情報、個人情報が含まれていないことを確認しました。
+          required: true
