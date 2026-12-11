@@ -23,16 +23,16 @@ Nothing is sent without your action.
 2. Choose how to send: email (private — a Gmail draft in your browser, or your email app) or a GitHub issue (public).
 3. The window only opens a draft. You decide whether to send the email or submit the issue.
 
-When you open a GitHub draft, the title and report text are placed in the link, so they reach GitHub as soon as the page opens, before you submit.
+When you open a GitHub draft or a Gmail draft in your browser, the title and report text are placed in the link, so they reach GitHub or Google as soon as the page opens, before you submit or send. A GitHub issue becomes public only after you submit it.
 
 What a report contains:
 
 | Report | Environment details included |
 | --- | --- |
-| Feature request on GitHub (public) | Yotsumeuo version and build ID, Rhino version, Windows version. Your name is not included. |
+| Feature request on GitHub (public) | Yotsumeuo version and build ID, Rhino version, Windows version. |
 | Bug report, and anything sent by email | The items above, plus details that help with display problems: .NET runtime, graphics card, displays and scaling, canvas DPI, Rhino's language, and the preview's settings at the time of the report (display mode, view, sizes, background, toolbar layout, number of assigned shortcuts). |
 
-Never included: your models, file paths, document names, user name, PC name, or the list of your other plug-ins.
+Never included: your models, file paths, document names, user name, PC name, or the list of your other plug-ins. If you type your name for a reply, it goes only into an email report, never into a GitHub report.
 
 Logs are never sent automatically. If a log would help, save it with **Save log…** in the report preview and attach it yourself.
 

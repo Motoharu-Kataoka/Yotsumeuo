@@ -17,7 +17,7 @@ GrasshopperのキャンバスにRhinoのビューを表示するプラグイン�
 - **設定**：Settingsで次の項目を設定できます。
   - Display：Background、Viewport guides、Axes size、Preview opacity、Frame rate limit
   - Layout：Preview layer（Front・Back）、Position、Startup layout
-  - Shortcuts：操作ごとにショートカットキーやキーの組み合わせを割り当てられます。保存したキーに戻すこともできます。
+  - Shortcuts：操作ごとにショートカットキーやキーの組み合わせを割り当てられます。保存したキーに戻すこともできます。`Keep typing in Grasshopper`（既定でON）がONのときは、GHのキャンバスで打った英数字のキーがRhinoのコマンド欄に届きません。
   - Theme（キャンバスに合わせる・Light・Dark）：Settings右上のボタンで切り替えます。
 - **はじめに**：最初の起動でGet startedのチェックリストが開き、見つけにくい右クリックの操作（プレビューのグリップ・枠の辺・ツールバー）を、Show meで実際に動かしながら確認できます。あとから`Yotsumeuo → Get started`で開き直せます。
 
@@ -34,7 +34,7 @@ GrasshopperのキャンバスにRhinoのビューを表示するプラグイン�
 RhinoのPackage Managerからインストールします。
 
 1. Rhino 8をSR38以降に更新し、作業を保存します（SR37以前のRhino 8では、Package ManagerでYotsumeuoが見つからないことがあります）。
-2. Rhinoのコマンド欄に`PackageManager`と入力します。
+2. Rhinoのコマンド欄に`_PackageManager`と入力します。
 3. `Yotsumeuo`を検索し、作者（Motoharu KATAOKA）とバージョンを確認して`Install`を押します。
 4. インストール後、Rhinoを再起動します。
 5. Grasshopperを開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはGrasshopperのコンポーネントより手前（Front）に表示されます。
@@ -58,7 +58,7 @@ Yotsumeuoは、利用者が操作しない限り、ネットワークへ情報�
 不具合の報告など環境情報が必要な連絡は、Grasshopperのメニューバーの`Yotsumeuo → Feedback / report a bug…`から送ってください。
 
 - Yotsumeuo・Rhino・Windowsのバージョンと、画面やGPUの基本情報が自動で入ります（GitHubで公開する要望には、バージョン情報だけが入ります）。送る前に`Show all`で全文を確認できます。
-- 送り方は、メール（非公開。Gmailの下書きをブラウザーで開くか、メールアプリで開く）と、GitHubのIssue（公開）から選べます。どちらも下書きを開くだけなので、内容を確認してから送るかどうかを決められます。GitHubの下書きは題名と本文がURLに入るため、ページを開いた時点でGitHubに届きます（公開されるのは投稿した後です）。詳しくは[PRIVACY.ja.md](./PRIVACY.ja.md)を参照してください。
+- 送り方は、メール（非公開。Gmailの下書きをブラウザーで開くか、メールアプリで開く）と、GitHubのIssue（公開）から選べます。どちらも下書きを開くだけなので、内容を確認してから送るかどうかを決められます。GitHubの下書きとブラウザーのGmailの下書きは、題名と本文がURLに入るため、ページを開いた時点でGitHubやGoogleに届きます（GitHubで公開されるのは投稿した後です）。詳しくは[PRIVACY.ja.md](./PRIVACY.ja.md)を参照してください。
 - モデル、ファイルの場所、ユーザー名、メールアドレスは入りません。
 - 原因の調査にログが役立つ場合は、`Save log…`で保存して自分で添付してください。ログが自動で送られることはありません。
 

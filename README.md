@@ -14,7 +14,7 @@ A free plug-in that shows a live Rhino view on the Grasshopper canvas. Check you
 - **Navigation and editing**: Turn on Navigate to orbit, pan, zoom, and select Rhino objects inside the preview; with Rhino's Gumball enabled, edit them with Gumball. Grasshopper preview geometry that is not baked cannot be selected or edited.
 - **Views and display modes**: Choose a Rhino viewport (or Active viewport) from View, and switch Rhino display modes such as Wireframe, Shaded, Rendered, and Ghosted.
 - **Image export**: Export either Preview or Canvas (`Visible canvas`, `All objects`, or `Selected area`), check the result in Output preview before saving, and choose a format and dimensions (`Unit`: `px` or `mm`; available options depend on the format, and `mm` is not available for WebP). `Selected area` captures the bounding rectangle of selected components and can include nearby unselected components. Drag a number field's label (such as `W` or `H`) sideways to change its value. Save the settings you use often as presets, then rename, delete, or drag them into a new order.
-- **Settings**: Configure Display (`Background`, `Viewport guides`, `Axes size`, `Preview opacity`, `Frame rate limit`), Layout (`Preview layer` (`Front` / `Back`), `Position`, `Startup layout`), and Shortcuts (assign a shortcut or key combo to each action, or revert to the saved keys). The button at the top right of Settings switches the theme (follow the canvas, `Light`, or `Dark`).
+- **Settings**: Configure Display (`Background`, `Viewport guides`, `Axes size`, `Preview opacity`, `Frame rate limit`), Layout (`Preview layer` (`Front` / `Back`), `Position`, `Startup layout`), and Shortcuts (assign a shortcut or key combo to each action, or revert to the saved keys; `Keep typing in Grasshopper`, on by default, keeps letter and number keys typed on the GH canvas from reaching Rhino's command line). The button at the top right of Settings switches the theme (follow the canvas, `Light`, or `Dark`).
 - **Get started**: On first launch, the Get started checklist opens and walks you through the hard-to-find right-click actions (the preview grip, the frame edges, and the toolbar), each with a **Show me** demonstration. Reopen it any time from `Yotsumeuo → Get started`.
 
 ### Requirements
@@ -29,7 +29,7 @@ A free plug-in that shows a live Rhino view on the Grasshopper canvas. Check you
 Install from the Rhino Package Manager:
 
 1. Update Rhino 8 to SR38 or later (on an earlier Rhino 8, Package Manager may not find Yotsumeuo), and save your work.
-2. Type `PackageManager` in the Rhino command line.
+2. Type `_PackageManager` in the Rhino command line.
 3. Search for `Yotsumeuo`, verify the author (`Motoharu KATAOKA`) and version, and click `Install`.
 4. Restart Rhino after installing.
 5. Open Grasshopper and check that one `Yotsumeuo` menu and one toolbar appear and the preview shows on the canvas. Unless you saved a layout, Navigate is on at every launch and the preview sits in front of Grasshopper components (`Front`).
@@ -50,7 +50,7 @@ Yotsumeuo never sends information over the network without your action.
 
 #### 1. From the Grasshopper menu bar (recommended)
 
-For bug reports and anything that needs environment details, choose `Yotsumeuo → Feedback / report a bug…` in the Grasshopper menu bar. It fills in your Yotsumeuo, Rhino, and Windows versions and basic display and GPU information (feature requests posted publicly on GitHub include only the version lines), and **Show all** shows the full report before you send it. Choose email (private: open a Gmail draft in your browser, or use your email app) or a GitHub issue (public). Either way it only opens a draft, so you decide whether to send it. It does not include your model, file paths, user name, or email address. A GitHub draft carries its title and text in the link, so they reach GitHub when the page opens; they become public only when you submit. See [PRIVACY.md](./PRIVACY.md) for details. If a log would help, save it with **Save log…** and attach it yourself; logs are never sent automatically.
+For bug reports and anything that needs environment details, choose `Yotsumeuo → Feedback / report a bug…` in the Grasshopper menu bar. It fills in your Yotsumeuo, Rhino, and Windows versions and basic display and GPU information (feature requests posted publicly on GitHub include only the version lines), and **Show all** shows the full report before you send it. Choose email (private: open a Gmail draft in your browser, or use your email app) or a GitHub issue (public). Either way it only opens a draft, so you decide whether to send it. It does not include your model, file paths, user name, or email address. A GitHub draft or a Gmail draft in your browser carries its title and text in the link, so they reach GitHub or Google when the page opens; a GitHub issue becomes public only when you submit it. See [PRIVACY.md](./PRIVACY.md) for details. If a log would help, save it with **Save log…** and attach it yourself; logs are never sent automatically.
 
 #### 2. GitHub Issues (public)
 
