@@ -38,7 +38,7 @@ For first steps, see the Get started page ([https://yotsumeuo.com/getting-starte
 
 ### How to uninstall
 
-Save your work, open `PackageManager`, select `yotsumeuo` on the `Installed` tab, click `Uninstall`, and restart Rhino. Your saved settings (`%APPDATA%\Yotsumeuo`) and the WebP encoder cache (`%LOCALAPPDATA%\Yotsumeuo`) stay on the PC. To remove them, close Rhino and delete both folders.
+Save your work, open `_PackageManager`, select `yotsumeuo` on the `Installed` tab, click `Uninstall`, and restart Rhino. Your saved settings (`%APPDATA%\Yotsumeuo`) and the WebP encoder cache (`%LOCALAPPDATA%\Yotsumeuo`) stay on the PC. To remove them, close Rhino and delete both folders.
 
 ### Known issues
 

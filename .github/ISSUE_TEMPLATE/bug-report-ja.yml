@@ -22,8 +22,8 @@ body:
     id: rhino-version
     attributes:
       label: RhinoのバージョンとSR
-      description: 対応環境はWindows（x64）版のRhino 8 SR38以降です。Rhinoのコマンド欄でSystemInfoを実行するか、GrasshopperのYotsumeuo → Feedback / report a bug…の画面で確認できます。
-      placeholder: "例：Rhino 8 SR38"
+      description: 対応環境はWindows（x64）版のRhino 8 SR38以降です。Rhinoのコマンド欄で_SystemInfoを実行するか、GrasshopperのYotsumeuo → Feedback / report a bug…の画面で確認できます。
+      placeholder: "例：Rhino 8 SR38（8.38.26342）"
     validations:
       required: true
 

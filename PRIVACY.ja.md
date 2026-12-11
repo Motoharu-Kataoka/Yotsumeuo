@@ -46,6 +46,6 @@ Motoharu KATAOKA · https://yotsumeuo.com/ja/
 
 ## アンインストール方法
 
-作業を保存し、Rhinoの`PackageManager`を開いて、Installedタブで`yotsumeuo`を選び、`Uninstall`を押してからRhinoを再起動します。
+作業を保存し、Rhinoの`_PackageManager`を開いて、Installedタブで`yotsumeuo`を選び、`Uninstall`を押してからRhinoを再起動します。
 
 アンインストールしても設定は残ります。すべて消すときは、Rhinoを閉じてから`%APPDATA%\Yotsumeuo`と`%LOCALAPPDATA%\Yotsumeuo`を削除してください。

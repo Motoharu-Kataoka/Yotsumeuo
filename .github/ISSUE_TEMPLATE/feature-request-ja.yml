@@ -20,7 +20,7 @@ body:
     id: proposal
     attributes:
       label: こうなってほしい動作
-      description: 具体的な動作や設定の案があれば書いてください。
+      description: Yotsumeuoにどう動いてほしいかを書いてください。
     validations:
       required: true
 

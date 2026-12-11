@@ -46,6 +46,6 @@ Motoharu KATAOKA · https://yotsumeuo.com
 
 ## How to remove it
 
-Save your work, open Rhino's `PackageManager`, select `yotsumeuo` on the Installed tab, click **Uninstall**, and restart Rhino.
+Save your work, open Rhino's `_PackageManager`, select `yotsumeuo` on the Installed tab, click **Uninstall**, and restart Rhino.
 
 Uninstalling keeps your settings. To remove everything, close Rhino and delete `%APPDATA%\Yotsumeuo` and `%LOCALAPPDATA%\Yotsumeuo`.

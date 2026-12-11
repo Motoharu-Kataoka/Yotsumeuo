@@ -43,7 +43,7 @@ RhinoのPackage Managerからインストールします。
 
 ### アンインストール方法
 
-作業を保存してRhinoの`PackageManager`を開き、`Installed`タブで`yotsumeuo`を選んで`Uninstall`を押し、Rhinoを再起動します。設定（`%APPDATA%\Yotsumeuo`）と、WebPの書き出しに使うキャッシュ（`%LOCALAPPDATA%\Yotsumeuo`）はPCに残ります。消すときは、Rhinoを閉じてから両方のフォルダーを削除してください。
+作業を保存してRhinoの`_PackageManager`を開き、`Installed`タブで`yotsumeuo`を選んで`Uninstall`を押し、Rhinoを再起動します。設定（`%APPDATA%\Yotsumeuo`）と、WebPの書き出しに使うキャッシュ（`%LOCALAPPDATA%\Yotsumeuo`）はPCに残ります。消すときは、Rhinoを閉じてから両方のフォルダーを削除してください。
 
 ### 既知の問題
 

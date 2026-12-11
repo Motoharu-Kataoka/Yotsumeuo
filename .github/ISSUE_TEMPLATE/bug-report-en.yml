@@ -22,8 +22,8 @@ body:
     id: rhino-version
     attributes:
       label: Rhino version and Service Release (SR)
-      description: Required minimum is Rhino 8 SR38 on Windows (x64). Check with the SystemInfo command in Rhino or in Yotsumeuo → Feedback / report a bug….
-      placeholder: "Example: Rhino 8 SR38"
+      description: Required minimum is Rhino 8 SR38 on Windows (x64). Check with the _SystemInfo command in Rhino or in Yotsumeuo → Feedback / report a bug….
+      placeholder: "Example: Rhino 8 SR38 (8.38.26342)"
     validations:
       required: true
 
