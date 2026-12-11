@@ -34,7 +34,7 @@ RhinoのPackage Managerからインストールします（推奨）。
 
 1. 作業を保存します。
 2. Rhinoのコマンド欄に`PackageManager`と入力します。
-3. パッケージ名`yotsumeuo`を検索し、作者（Motoharu KATAOKA）とバージョンを確認して`Install`を押します。
+3. `Yotsumeuo`を検索し、作者（Motoharu KATAOKA）とバージョンを確認して`Install`を押します。
 4. インストール後、Rhinoを再起動します。
 5. Grasshopperを開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはキャンバスの最前面に表示されます。
 

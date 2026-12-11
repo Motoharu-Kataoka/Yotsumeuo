@@ -17,7 +17,7 @@ Yotsumeuo shows a Rhino view on the Grasshopper canvas. Inside that preview you 
 
 ## Sending feedback is always your choice
 
-Nothing is sent until you send it yourself.
+Nothing is sent without your action.
 
 1. Choose `Yotsumeuo → Feedback / report a bug…` in the Grasshopper menu bar. **Show all** shows the full report before you do anything with it.
 2. Choose how to send: email (private — a Gmail draft in your browser, or your email app) or a GitHub issue (public).

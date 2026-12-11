@@ -30,7 +30,7 @@ Install from the Rhino Package Manager (recommended):
 
 1. Save your work.
 2. Type `PackageManager` in the Rhino command line.
-3. Search for `yotsumeuo`, verify the author (`Motoharu KATAOKA`) and version, and click `Install`.
+3. Search for `Yotsumeuo`, verify the author (`Motoharu KATAOKA`) and version, and click `Install`.
 4. Restart Rhino after installing.
 5. Open Grasshopper and check that one `Yotsumeuo` menu and one toolbar appear and the preview shows on the canvas. Unless you saved a layout, Navigate is on at every launch and the preview sits in front of the canvas.
 
