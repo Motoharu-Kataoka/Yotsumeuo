@@ -2,7 +2,7 @@
 
 GrasshopperのキャンバスにRhinoのビューを表示するプラグインです。専用のコンポーネントを置かずに、モデルの確認、視点の操作、Rhinoオブジェクトの選択とGumball操作、画像の書き出しができます。
 
-- 公式サイト：[https://yotsumeuo.com](https://yotsumeuo.com)
+- 公式サイト：[https://yotsumeuo.com/ja/](https://yotsumeuo.com/ja/)
 - English README：[README.md](./README.md)
 
 > このリポジトリではソースコードを公開していません。配布の案内と、不具合の報告・要望の窓口（Issues）として使います。
@@ -39,7 +39,7 @@ RhinoのPackage Managerからインストールします。
 4. インストール後、Rhinoを再起動します。
 5. Grasshopperを開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはGrasshopperのコンポーネントより手前（Front）に表示されます。
 
-最初の操作は、公式サイトの「Install」（[https://yotsumeuo.com/install/](https://yotsumeuo.com/install/)）と同梱の`QUICK_START_JA.txt`を参照してください。YotsumeuoはFood4Rhinoにも掲載する予定です。
+最初の操作は、公式サイトの「導入」（[https://yotsumeuo.com/ja/install/](https://yotsumeuo.com/ja/install/)）と同梱の`QUICK_START_JA.txt`を参照してください。YotsumeuoはFood4Rhinoにも掲載する予定です。
 
 ### アンインストール方法
 
@@ -60,7 +60,7 @@ Yotsumeuoは、利用者が操作しない限り、ネットワークへ情報�
 - Yotsumeuo・Rhino・Windowsのバージョンと、画面やGPUの基本情報が自動で入ります（GitHubで公開する要望には、バージョン情報だけが入ります）。送る前に`Show all`で全文を確認できます。
 - 送り方は、メール（非公開。Gmailの下書きをブラウザーで開くか、メールアプリで開く）と、GitHubのIssue（公開）から選べます。どちらも下書きを開くだけなので、内容を確認してから送るかどうかを決められます。GitHubの下書きとブラウザーのGmailの下書きは、題名と本文がURLに入るため、ページを開いた時点でGitHubやGoogleに届きます（GitHubで公開されるのは投稿した後です）。詳しくは[PRIVACY.ja.md](./PRIVACY.ja.md)を参照してください。
 - モデル、ファイルの場所、ユーザー名、メールアドレスは入りません。
-- 原因の調査にログが役立つ場合は、`Save log…`で保存して自分で添付してください。ログが自動で送られることはありません。
+- 原因の調査にログが役立つ場合は、`Show all`で開く報告の全文の画面で`Save log…`を押して保存し、自分で添付してください。ログが自動で送られることはありません。
 
 #### 2. このリポジトリのIssues（公開）
 
@@ -75,7 +75,7 @@ Yotsumeuoは、利用者が操作しない限り、ネットワークへ情報�
 
 ### 利用条件（要約）
 
-以下は、同梱の`LICENSE.txt`に基づく要約です。正式な条件は、製品に同梱の`LICENSE.txt`と公式サイトの「利用条件」（[https://yotsumeuo.com/terms/](https://yotsumeuo.com/terms/)）で確認してください。
+以下は、同梱の`LICENSE.txt`に基づく要約です。正式な条件は、製品に同梱の`LICENSE.txt`と公式サイトの「利用条件」（[https://yotsumeuo.com/ja/terms/](https://yotsumeuo.com/ja/terms/)）で確認してください。
 
 - Yotsumeuoは無料で、個人・教育・業務・商用のいずれにも使えます。必要なRhinoなどのライセンスは、利用者が別途用意してください。
 - 法令で認められる場合を除き、販売や再配布はできません。自分の組織の端末へ業務や教育のために導入することは、再配布に当たりません。

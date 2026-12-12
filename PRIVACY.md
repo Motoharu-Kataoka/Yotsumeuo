@@ -38,7 +38,7 @@ Logs are never sent automatically. If a log would help, save it with **Save logâ
 
 ## Included third-party software
 
-Yotsumeuo includes `cwebp` from libwebp (for WebP export) and the Geist and Lato fonts. Their licences are in `THIRD_PARTY_NOTICES.txt`, `OFL-Geist.txt`, and `OFL-Lato.txt` in the package.
+Yotsumeuo includes `cwebp` from libwebp (for WebP export) and the Geist and Lato fonts. Their licenses are in `THIRD_PARTY_NOTICES.txt`, `OFL-Geist.txt`, and `OFL-Lato.txt` in the package.
 
 ## Who makes it
 

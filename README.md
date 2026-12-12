@@ -34,7 +34,7 @@ Install from the Rhino Package Manager:
 4. Restart Rhino after installing.
 5. Open Grasshopper and check that one `Yotsumeuo` menu and one toolbar appear and the preview shows on the canvas. Unless you saved a layout, Navigate is on at every launch and the preview sits in front of Grasshopper components (`Front`).
 
-For first steps, see the Install page ([https://yotsumeuo.com/install/](https://yotsumeuo.com/install/)) or the included `QUICK_START_EN.txt`. Yotsumeuo will also be listed on Food4Rhino.
+For first steps, see the Installation page ([https://yotsumeuo.com/install/](https://yotsumeuo.com/install/)) or the included `QUICK_START_EN.txt`. Yotsumeuo will also be listed on Food4Rhino.
 
 ### How to uninstall
 
@@ -50,7 +50,7 @@ Yotsumeuo never sends information over the network without your action.
 
 #### 1. From the Grasshopper menu bar (recommended)
 
-For bug reports and anything that needs environment details, choose `Yotsumeuo → Feedback / report a bug…` in the Grasshopper menu bar. It fills in your Yotsumeuo, Rhino, and Windows versions and basic display and GPU information (feature requests posted publicly on GitHub include only the version lines), and **Show all** shows the full report before you send it. Choose email (private: open a Gmail draft in your browser, or use your email app) or a GitHub issue (public). Either way it only opens a draft, so you decide whether to send it. It does not include your model, file paths, user name, or email address. A GitHub draft or a Gmail draft in your browser carries its title and text in the link, so they reach GitHub or Google when the page opens; a GitHub issue becomes public only when you submit it. See [PRIVACY.md](./PRIVACY.md) for details. If a log would help, save it with **Save log…** and attach it yourself; logs are never sent automatically.
+For bug reports and anything that needs environment details, choose `Yotsumeuo → Feedback / report a bug…` in the Grasshopper menu bar. It fills in your Yotsumeuo, Rhino, and Windows versions and basic display and GPU information (feature requests posted publicly on GitHub include only the version lines), and **Show all** shows the full report before you send it. Choose email (private: open a Gmail draft in your browser, or use your email app) or a GitHub issue (public). Either way it only opens a draft, so you decide whether to send it. It does not include your model, file paths, user name, or email address. A GitHub draft or a Gmail draft in your browser carries its title and text in the link, so they reach GitHub or Google when the page opens; a GitHub issue becomes public only when you submit it. See [PRIVACY.md](./PRIVACY.md) for details. If a log would help, save it with **Save log…** in the report preview (**Show all**) and attach it yourself; logs are never sent automatically.
 
 #### 2. GitHub Issues (public)
 
