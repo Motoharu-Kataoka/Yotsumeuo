@@ -2,7 +2,7 @@
 
 A free plug-in that shows a live Rhino view on the Grasshopper canvas. Check your model, move the view, select Rhino objects and edit them with Gumball, and export images without adding a dedicated Grasshopper component.
 
-- Website: [https://yotsumeuo.com](https://yotsumeuo.com) (opening on December 12, 2026)
+- Website: [https://yotsumeuo.com](https://yotsumeuo.com)
 - 日本語：[README.ja.md](./README.ja.md)
 
 > This repository does not host source code. It is the public hub for distribution details, bug reports, and feature requests.
@@ -34,7 +34,7 @@ Install from the Rhino Package Manager:
 4. Restart Rhino after installing.
 5. Open Grasshopper and check that one `Yotsumeuo` menu and one toolbar appear and the preview shows on the canvas. Unless you saved a layout, Navigate is on at every launch and the preview sits in front of Grasshopper components (`Front`).
 
-For first steps, open `Yotsumeuo → Get started` in Grasshopper or see the included `QUICK_START_EN.txt`. The Get started page on the website opens on December 12, 2026. Yotsumeuo will also be listed on Food4Rhino.
+For first steps, see the Install page ([https://yotsumeuo.com/install/](https://yotsumeuo.com/install/)) or the included `QUICK_START_EN.txt`. Yotsumeuo will also be listed on Food4Rhino.
 
 ### How to uninstall
 
@@ -65,7 +65,7 @@ For private inquiries, or if Yotsumeuo will not install or Rhino will not start,
 
 ### Terms of use (summary)
 
-This summary is governed by the included `LICENSE.txt`. See the included `LICENSE.txt`, or [TERMS.md](./TERMS.md) with the same full text, for the binding full terms. The Terms of use page on the website opens on December 12, 2026.
+This summary is governed by the included `LICENSE.txt`. See the included `LICENSE.txt` and the Terms of use page ([https://yotsumeuo.com/terms/](https://yotsumeuo.com/terms/)) for the binding full terms.
 
 - Yotsumeuo is free to use for personal, educational, business, and commercial work. You must obtain any required license for Rhino and other host products separately.
 - Except where applicable law permits otherwise, selling or redistribution is prohibited. Deploying Yotsumeuo on devices within your own organization for work or education is not redistribution.

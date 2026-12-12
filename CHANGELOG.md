@@ -17,7 +17,7 @@ Rhino 8 SR38 or later for Windows (x64).
 
 ### Known issues
 - Yotsumeuo is built for Rhino 8 SR38 (8.38.26342). On an earlier Rhino 8 build, it may not load. Update Rhino to the latest service release.
-- On a heavy document, the screen can take about 0.05–0.1 s to update after you drop the toolbar.
+- On a heavy document, the screen can take about 0.05–0.1 s to update after you drag the toolbar and release it.
 
 ### Upgrade notes
 None.
