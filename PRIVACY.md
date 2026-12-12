@@ -13,7 +13,7 @@ Yotsumeuo shows a Rhino view on the Grasshopper canvas. Inside that preview you 
 ## What it stores on your PC
 
 - Settings and layout: `%APPDATA%\Yotsumeuo\preferences.xml`
-- The WebP encoder, after your first WebP export: `%LOCALAPPDATA%\Yotsumeuo\bin\<sha256>\cwebp.exe` (checked against its SHA-256 before use)
+- The WebP encoder included in Yotsumeuo, saved from the plug-in on your first WebP export: `%LOCALAPPDATA%\Yotsumeuo\bin\<sha256>\cwebp.exe` (checked against its SHA-256 before use)
 
 ## Sending feedback is always your choice
 

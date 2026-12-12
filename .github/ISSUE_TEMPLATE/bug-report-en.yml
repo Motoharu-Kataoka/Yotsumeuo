@@ -32,7 +32,7 @@ body:
     attributes:
       label: Windows version and display scaling
       description: Check Windows Settings → System → About and Display → Scale (helpful for UI issues).
-      placeholder: "Example: Windows 11 (x64), display scale shown in Windows Settings"
+      placeholder: "Example: Windows 11 24H2 (x64), 125%"
     validations:
       required: true
 

@@ -13,7 +13,7 @@ GrasshopperのキャンバスにRhinoのビューを表示します。プレビ�
 ## PCに保存するもの
 
 - 設定と配置：`%APPDATA%\Yotsumeuo\preferences.xml`
-- WebPのエンコーダー（初めてWebPで書き出したときに保存）：`%LOCALAPPDATA%\Yotsumeuo\bin\<sha256>\cwebp.exe`（使う前にSHA-256で照合します）
+- Yotsumeuoに同梱のWebPエンコーダー（初めてWebPで書き出したときに、プラグインから取り出して保存）：`%LOCALAPPDATA%\Yotsumeuo\bin\<sha256>\cwebp.exe`（使う前にSHA-256で照合します）
 
 ## 報告を送るかどうかは利用者が決めます
 

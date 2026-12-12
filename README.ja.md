@@ -13,7 +13,7 @@ GrasshopperのキャンバスにRhinoのビューを表示するプラグイン�
 - **配置とドッキング**：プレビューは移動やサイズ変更ができます。ツールバーは、キャンバスの四隅やプレビューの辺に表示される印へドッキングできます。
 - **視点の操作と編集**：NavigateをONにすると、プレビュー内で回転・パン・ズームと、Rhinoオブジェクトの選択ができます。RhinoのGumballを有効にしていれば、Gumballで編集できます。ベイクしていないGrasshopperのプレビューの形状は、選択も編集もできません。
 - **ビューと表示モードの切り替え**：ViewでRhinoのビュー（またはActive viewport）を選び、Display modeでWireframe・Shaded・Rendered・Ghostedなどを切り替えられます。
-- **画像の書き出し**：PreviewまたはCanvas（Visible canvas・All objects・Selected area）を選び、形式と寸法（Unit：px／mm）を調整してOutput previewで確認してから保存できます。選べる設定は形式によって異なり、WebPではmmを選べません。Selected areaは選択したコンポーネントを囲む矩形範囲のため、近くにある未選択のコンポーネントも含まれる場合があります。W・Hなどの数値は、欄の左のラベルを横にドラッグしても変えられます。よく使う設定はプリセットとして保存でき、名前の変更・削除・ドラッグでの並べ替えができます。
+- **画像の書き出し**：PreviewまたはCanvas（Visible canvas・All objects・Selected area）を選び、形式と寸法（Unit：px／mm）を調整してOutput previewで確認してから保存できます。選べる設定は形式によって異なり、WebPではmmを選べません。Selected areaを使うときは、Export image…を開く前にキャンバスでコンポーネントを選んでおきます。選んだコンポーネントを囲む矩形範囲のため、近くにある未選択のコンポーネントも含まれる場合があります。幅・高さの欄の左の印や、DPIなどのラベルを横にドラッグしても、数値を変えられます。よく使う設定はプリセットとして保存でき、名前の変更・削除・ドラッグでの並べ替えができます。
 - **設定**：Settingsで次の項目を設定できます。
   - Display：Background、Viewport guides、Axes size、Preview opacity、Frame rate limit
   - Layout：Preview layer（Front・Back）、Position、Startup layout
