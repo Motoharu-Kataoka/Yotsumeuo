@@ -14,7 +14,7 @@ body:
     attributes:
       label: お使いのYotsumeuoのバージョン
       description: 公開中の最新版ではなく、手元のPCにインストールされているバージョンを書いてください（Package ManagerのInstalledタブ、またはGrasshopperのメニューバーにあるYotsumeuo → Feedback / report a bug…で確認できます）。
-      placeholder: "例：1.0.0"
+      placeholder: "例：1.0.1"
     validations:
       required: true
 

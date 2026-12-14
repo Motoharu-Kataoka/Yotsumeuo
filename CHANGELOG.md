@@ -1,5 +1,11 @@
 # Release notes
 
+## 1.0.1 - 2026-12-14
+
+### Fixes
+- Pressing Ctrl+Z once now undoes a paste in a name field, even when the text mixes English and Japanese.
+- The Feedback window now shows the Windows version once (for example, “Windows 11” instead of “Windows Windows 11”).
+
 ## 1.0.0 - 2026-12-12
 
 ### Changes

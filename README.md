@@ -22,7 +22,7 @@ A free plug-in that shows a live Rhino view on the Grasshopper canvas. Check you
 - **Runs on**: Rhino 8 SR38 or later for Windows (x64)
 - **Not available for**: Rhino for macOS, Rhino 7, and Rhino 8 earlier than SR38 (Windows x64 only)
 - **Planned**: Support for Grasshopper 2 in Rhino 9 is under consideration. No date yet.
-- **Version and price**: Version 1.0.0, free (obtain any required Rhino license separately; commercial use allowed; closed source)
+- **Version and price**: Version 1.0.1, free (obtain any required Rhino license separately; commercial use allowed; closed source)
 
 ### How to install
 

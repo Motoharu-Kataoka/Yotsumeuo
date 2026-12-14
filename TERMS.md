@@ -1,8 +1,8 @@
 # Yotsumeuo Terms of use / 利用条件
 
-This is the same text as `LICENSE.txt` in the Yotsumeuo package (version 1.0.0).
+This is the same text as `LICENSE.txt` in the Yotsumeuo package (version 1.0.1).
 
-本文は、Yotsumeuoのパッケージに同梱の`LICENSE.txt`（バージョン1.0.0）と同じです。
+本文は、Yotsumeuoのパッケージに同梱の`LICENSE.txt`（バージョン1.0.1）と同じです。
 
 Yotsumeuo 利用条件
 
