@@ -1,16 +1,64 @@
-# Yotsumeuo
+<p align="center">
+  <img src="docs/images/logo.png" width="96" alt="Yotsumeuoのロゴ">
+</p>
 
-GrasshopperのキャンバスにRhinoのビューを表示するプラグインです。専用のコンポーネントを置かずに、モデルの確認、視点の操作、Rhinoオブジェクトの選択とGumball操作、画像の書き出しができます。
+<h1 align="center">Yotsumeuo</h1>
 
-- 公式サイト：[https://yotsumeuo.com/ja/](https://yotsumeuo.com/ja/)
-- English README：[README.md](./README.md)
+<p align="center">
+  GrasshopperのキャンバスにRhinoのビューを表示する無料のプラグインです。<br>
+  Windows（x64）版のRhino 8 SR38以降・Package Managerから導入
+</p>
+
+<p align="center">
+  <a href="https://yotsumeuo.com/ja/">公式サイト</a> ·
+  <a href="https://yotsumeuo.com/ja/install/">導入ガイド</a> ·
+  <a href="#不具合の報告要望">不具合の報告</a> ·
+  <a href="./README.md">English</a>
+</p>
+
+<p align="center">
+  <img src="docs/images/hero.webp" width="880" alt="Grasshopperのスライダーを動かすと、キャンバス上のRhinoのビューが更新される">
+</p>
 
 > このリポジトリではソースコードを公開していません。配布の案内と、不具合の報告・要望の窓口（Issues）として使います。
 
-### できること
+## できること
+
+### キャンバスから離れずにモデルを確認
+
+Grasshopperのパラメーターを変えると、定義のすぐ横でRhinoのモデルが更新される様子を確認できます。定義に専用のコンポーネントは追加されません（下の画像は、比べるために左にRhinoのウィンドウを並べています）。
+
+<p><img src="docs/images/live-view.webp" width="760" alt="左はRhinoのウィンドウ、右はGrasshopperのキャンバス上のYotsumeuoのプレビューで、同じモデルが映っている"></p>
+
+### 選択してGumballで編集
+
+NavigateをONにすると、プレビュー内で回転・パン・ズームと、Rhinoオブジェクトの選択ができます。RhinoのGumballを有効にしていれば、Gumballで編集できます。ベイクしていないGrasshopperのプレビューの形状は、選択も編集もできません。
+
+<p><img src="docs/images/gumball.webp" width="560" alt="プレビューの中でRhinoオブジェクトをGumballで動かしている"></p>
+
+### ビューと表示モードの切り替え
+
+ViewでRhinoのビュー（またはActive viewport）を選び、Display modeでWireframe・Shaded・Rendered・Ghostedなどを切り替えられます。
+
+<p><img src="docs/images/display-modes.webp" width="760" alt="プレビューの横に表示モードのメニューが開いている"></p>
+
+### 画像の書き出し
+
+プレビューまたはキャンバスを、Output previewで確かめながら、形式とサイズを選んで保存できます。
+
+<p><img src="docs/images/export.webp" width="560" alt="Output previewのある書き出しの画面"></p>
+
+### 好きな位置に置く
+
+プレビューは移動やサイズ変更ができます。ツールバーは、キャンバスの四隅やプレビューの辺に沿ってドッキングできます。
+
+<p><img src="docs/images/layout-dock.webp" width="760" alt="ツールバーをキャンバスの右上の隅にドッキングしている"></p>
+
+<details>
+<summary><b>機能の詳しい説明</b></summary>
 
 - **キャンバス上のRhinoビュー表示**：定義のパラメーターを変えながら、同じキャンバス内でモデルを確認できます。
-- **配置とドッキング**：プレビューは移動やサイズ変更ができます。ツールバーは、キャンバスの四隅やプレビューの辺に表示される印へドッキングできます。
+- **配置とドッキング**：プレビューは移動やサイズ変更ができます。ツールバー（縦向き・横向き）は、キャンバスの四隅やプレビューの辺に表示される印へドッキングできます。
 - **視点の操作と編集**：NavigateをONにすると、プレビュー内で回転・パン・ズームと、Rhinoオブジェクトの選択ができます。RhinoのGumballを有効にしていれば、Gumballで編集できます。ベイクしていないGrasshopperのプレビューの形状は、選択も編集もできません。
 - **ビューと表示モードの切り替え**：ViewでRhinoのビュー（またはActive viewport）を選び、Display modeでWireframe・Shaded・Rendered・Ghostedなどを切り替えられます。
 - **画像の書き出し**：PreviewまたはCanvas（Visible canvas・All objects・Selected area）を選び、形式と寸法（Unit：px／mm）を調整してOutput previewで確認してから保存できます。選べる設定は形式によって異なり、WebPではmmを選べません。Selected areaを使うときは、Export image…を開く前にキャンバスでコンポーネントを選んでおきます。選んだコンポーネントを囲む矩形範囲のため、近くにある未選択のコンポーネントも含まれる場合があります。幅・高さの欄の左の印や、DPIなどのラベルを横にドラッグしても、数値を変えられます。よく使う設定はプリセットとして保存でき、名前の変更・削除・ドラッグでの並べ替えができます。
@@ -21,7 +69,9 @@ GrasshopperのキャンバスにRhinoのビューを表示するプラグイン�
   - Theme（キャンバスに合わせる・Light・Dark）：Settings右上のボタンで切り替えます。
 - **はじめに**：最初の起動でGet startedのチェックリストが開き、見つけにくい右クリックの操作（プレビューのグリップ・枠の辺・ツールバー）を、Show meで実際に動かしながら確認できます。あとから`Yotsumeuo → Get started`で開き直せます。
 
-### 対応環境
+</details>
+
+## 対応環境
 
 - **使える環境**：Windows（x64）版のRhino 8 SR38以降
 - **使えない環境**：macOS版のRhino、Rhino 7、Rhino 8 SR37以前（Windowsはx64のみ対応）
@@ -29,31 +79,31 @@ GrasshopperのキャンバスにRhinoのビューを表示するプラグイン�
 - **表示の言語**：製品内のメニューや設定画面は英語表記です。
 - **バージョンと価格**：バージョン1.0.1・無料（商用利用可・クローズドソース）。必要なRhinoのライセンスは別途用意してください。
 
-### インストール方法
+## インストール方法
 
 RhinoのPackage Managerからインストールします。
 
-1. Rhino 8をSR38以降に更新し、作業を保存します（SR37以前のRhino 8では、Package ManagerでYotsumeuoが見つからないことがあります）。
+1. 作業を保存し、必要に応じてRhino 8をSR38以降に更新します（SR37以前のRhino 8では、Package ManagerでYotsumeuoが見つからないことがあります）。
 2. Rhinoのコマンド欄に`_PackageManager`と入力します。
 3. `Yotsumeuo`を検索し、作者（Motoharu KATAOKA）とバージョンを確認して`Install`を押します。
 4. インストール後、Rhinoを再起動します。
 5. Grasshopperを開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはGrasshopperのコンポーネントより手前（Front）に表示されます。
 
-最初の操作は、公式サイトの「導入」（[https://yotsumeuo.com/ja/install/](https://yotsumeuo.com/ja/install/)）と同梱の`QUICK_START_JA.txt`を参照してください。YotsumeuoはFood4Rhinoにも掲載する予定です。
+最初の操作は、公式サイトの「導入」（[https://yotsumeuo.com/ja/install/](https://yotsumeuo.com/ja/install/)）と、インストールした製品に同梱の`QUICK_START_JA.txt`を参照してください。YotsumeuoはFood4Rhinoにも掲載する予定です。
 
-### アンインストール方法
+## アンインストール方法
 
 作業を保存してRhinoの`_PackageManager`を開き、`Installed`タブで`yotsumeuo`を選んで`Uninstall`を押し、Rhinoを再起動します。設定（`%APPDATA%\Yotsumeuo`）と、WebPの書き出しに使うキャッシュ（`%LOCALAPPDATA%\Yotsumeuo`）はPCに残ります。消すときは、Rhinoを閉じてから両方のフォルダーを削除してください。
 
-### 既知の問題
+## 既知の問題
 
 [CHANGELOG.md](CHANGELOG.md)の「Known issues」に載せています（英語）。
 
-### 不具合の報告・要望
+## 不具合の報告・要望
 
 Yotsumeuoは、利用者が操作しない限り、ネットワークへ情報を自動送信しません。
 
-#### 1. Grasshopperのメニューバーから送る（推奨）
+### 1. Grasshopperのメニューバーから送る（推奨）
 
 不具合の報告など環境情報が必要な連絡は、Grasshopperのメニューバーの`Yotsumeuo → Feedback / report a bug…`から送ってください。
 
@@ -62,18 +112,18 @@ Yotsumeuoは、利用者が操作しない限り、ネットワークへ情報�
 - モデル、ファイルの場所、ユーザー名、メールアドレスは入りません。
 - 原因の調査にログが役立つ場合は、`Show all`で開く報告の全文の画面で`Save log…`を押して保存し、自分で添付してください。ログが自動で送られることはありません。
 
-#### 2. このリポジトリのIssues（公開）
+### 2. このリポジトリのIssues（公開）
 
 公開してよい不具合の報告や機能要望は、このリポジトリの[Issueの作成画面](https://github.com/Motoharu-Kataoka/Yotsumeuo/issues/new/choose)からも送れます（投稿にはGitHubアカウントが必要です）。
 
 - Issuesに書いた内容は誰でも読めます。
 - 非公開のモデル、個人や組織の機密情報、ファイルのフルパスなどは貼らないでください。
 
-#### 3. メールで送る（非公開の問い合わせ・Rhinoを開けないとき）
+### 3. メールで送る（非公開の問い合わせ・Rhinoを開けないとき）
 
 非公開の問い合わせや、Yotsumeuoをインストールできない・Rhinoを開けないときは、[kataokamotoharu@gmail.com](mailto:kataokamotoharu@gmail.com)へ送ってください。
 
-### 利用条件（要約）
+## 利用条件（要約）
 
 以下は、同梱の`LICENSE.txt`に基づく要約です。正式な条件は、製品に同梱の`LICENSE.txt`と公式サイトの「利用条件」（[https://yotsumeuo.com/ja/terms/](https://yotsumeuo.com/ja/terms/)）で確認してください。
 
@@ -82,7 +132,7 @@ Yotsumeuoは、利用者が操作しない限り、ネットワークへ情報�
 - ソースコードは公開していません（オープンソースではありません）。
 - Yotsumeuoは現状のまま提供されます。法令で認められる範囲で保証はありません。重要なモデルや設定はバックアップを取ってください。
 
-### 作者・商標
+## 作者・商標
 
 - 作者：Motoharu KATAOKA
 - RhinoとGrasshopperは、Robert McNeel & Associatesの登録商標です。YotsumeuoはRobert McNeel & Associatesと提携しておらず、同社の承認を受けたものでもありません。
