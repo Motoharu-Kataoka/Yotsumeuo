@@ -6,6 +6,9 @@
 - Pressing Ctrl+Z once now undoes a paste in a name field, even when the text mixes English and Japanese.
 - The Feedback window now shows the Windows version once (for example, “Windows 11” instead of “Windows Windows 11”).
 
+### Known issues
+- The known issues listed under 1.0.0 still apply.
+
 ## 1.0.0 - 2026-12-12
 
 ### Changes

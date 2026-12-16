@@ -85,7 +85,7 @@ Install from the Rhino Package Manager:
 4. Restart Rhino after installing.
 5. Open Grasshopper and check that one `Yotsumeuo` menu and one toolbar appear and the preview shows on the canvas. Unless you saved a layout, Navigate is on at every launch and the preview sits in front of Grasshopper components (`Front`).
 
-For first steps, see the Installation page ([https://yotsumeuo.com/install/](https://yotsumeuo.com/install/)) or `QUICK_START_EN.txt`, which is included in the installed plug-in package. Yotsumeuo will also be listed on Food4Rhino.
+For first steps, see the Installation page ([https://yotsumeuo.com/install/](https://yotsumeuo.com/install/)) or `QUICK_START_EN.txt`, which is included in the installed plug-in package. Yotsumeuo is also listed on Food4Rhino: [https://www.food4rhino.com/en/app/yotsumeuo](https://www.food4rhino.com/en/app/yotsumeuo).
 
 ## How to uninstall
 

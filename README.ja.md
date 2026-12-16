@@ -89,7 +89,7 @@ RhinoのPackage Managerからインストールします。
 4. インストール後、Rhinoを再起動します。
 5. Grasshopperを開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはGrasshopperのコンポーネントより手前（Front）に表示されます。
 
-最初の操作は、公式サイトの「導入」（[https://yotsumeuo.com/ja/install/](https://yotsumeuo.com/ja/install/)）と、インストールした製品に同梱の`QUICK_START_JA.txt`を参照してください。YotsumeuoはFood4Rhinoにも掲載する予定です。
+最初の操作は、公式サイトの「導入」（[https://yotsumeuo.com/ja/install/](https://yotsumeuo.com/ja/install/)）と、インストールした製品に同梱の`QUICK_START_JA.txt`を参照してください。YotsumeuoはFood4Rhinoにも掲載しています（[https://www.food4rhino.com/en/app/yotsumeuo](https://www.food4rhino.com/en/app/yotsumeuo)）。
 
 ## アンインストール方法
 
