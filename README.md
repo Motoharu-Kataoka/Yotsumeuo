@@ -62,7 +62,7 @@ Move and resize the preview frame, and dock the toolbar to a canvas corner or al
 - **Navigation and editing**: Turn on Navigate to orbit, pan, zoom, and select Rhino objects inside the preview; with Rhino's Gumball enabled, edit them with Gumball. Grasshopper preview geometry that is not baked cannot be selected or edited.
 - **Views and display modes**: Choose a Rhino viewport (or Active viewport) from View, and switch Rhino display modes such as Wireframe, Shaded, Rendered, and Ghosted.
 - **Image export**: Export either Preview or Canvas (`Visible canvas`, `All objects`, or `Selected area`), check the result in Output preview before saving, and choose a format and dimensions (`Unit`: `px` or `mm`; available options depend on the format, and `mm` is not available for WebP). For `Selected area`, select components on the canvas before you open `Export image…`; it captures their bounding rectangle and can include nearby unselected components. Drag the width or height icon, or a label such as `DPI`, sideways to change a number field's value. Save the settings you use often as presets, then rename, delete, or drag them into a new order.
-- **Settings**: Configure Display (`Background`, `Viewport guides`, `Axes size`, `Preview opacity`, `Frame rate limit`), Layout (`Preview layer` (`Front` / `Back`), `Position`, `Startup layout`), and Shortcuts (assign a shortcut or key combo to each action, or revert to the saved keys; `Keep typing in Grasshopper`, on by default, keeps letter and number keys typed on the GH canvas from reaching Rhino's command line). The button at the top right of Settings switches the theme (follow the canvas, `Light`, or `Dark`).
+- **Settings**: Configure Display (`Background`, `Viewport guides`, `Axes size`, `Preview opacity`, `Frame rate limit`), Layout (`Preview layer` (`Front` / `Back`), `Position`, `Startup layout`), and Shortcuts (assign a shortcut or key combo to each action, or revert to the saved keys; `Keep typing in Grasshopper`, on by default, keeps letter and number keys typed on the GH canvas from reaching Rhino's command line). The `Theme` button to the left of the pin in Settings switches between light and dark. When the look matches the canvas again, it follows the canvas automatically.
 - **Get started**: On first launch, the Get started checklist opens and walks you through the hard-to-find right-click actions (the preview grip, the frame edges, and the toolbar), each with a **Show me** demonstration. Reopen it any time from `Yotsumeuo → Get started`.
 
 </details>
@@ -71,6 +71,7 @@ Move and resize the preview frame, and dock the toolbar to a canvas corner or al
 
 - **Runs on**: Rhino 8 SR38 or later for Windows (x64)
 - **Not available for**: Rhino for macOS, Rhino 7, or Rhino 8 earlier than SR38 (on Windows, x64 only)
+- **Rhino 9**: Not supported yet. We are checking compatibility.
 - **UI language**: Menus and settings in the plug-in are in English.
 - **Planned**: Support for Grasshopper 2 in Rhino 9 is under consideration. No date yet.
 - **Version and price**: Version 1.0.1, free (obtain any required Rhino license separately; commercial use allowed; closed source)
@@ -104,8 +105,8 @@ Yotsumeuo never sends information over the network without your action.
 For bug reports and anything that needs environment details, choose `Yotsumeuo → Feedback / report a bug…` in the Grasshopper menu bar.
 
 - It fills in your Yotsumeuo, Rhino, and Windows versions and basic display and GPU information (feature requests posted publicly on GitHub include only the version lines). **Show all** shows the full report before you send it.
-- Choose email (private: open a Gmail draft in your browser, or use your email app) or a GitHub issue (public). Either way it only opens a draft, so you decide whether to send it. A GitHub draft or a Gmail draft in your browser carries its title and text in the link, so they reach GitHub or Google when the page opens; a GitHub issue becomes public only when you submit it. See [PRIVACY.md](./PRIVACY.md) for details.
-- It does not include your model, file paths, user name, or email address.
+- Choose email (private: open a Gmail draft in your browser, or use your email app) or a GitHub issue (public). Either way it only opens a draft, so you decide whether to send it. A GitHub draft or a Gmail draft in your browser carries the title and report text in the link, so they reach GitHub or Google when the page opens; a GitHub issue becomes public only when you submit it. If the report is too long for the link, a Gmail draft or your email app gets only the beginning of the report and a GitHub draft gets only the title; the full report is always copied to the clipboard, so you can paste it over the shortened email text or into the GitHub issue. See [PRIVACY.md](./PRIVACY.md) for details.
+- It does not add your model, file paths, Windows username, or email address. The name you type (optional) goes into email reports only; GitHub issues appear under your GitHub username.
 - If a log would help, save it with **Save log…** in the report preview (**Show all**) and attach it yourself. Logs are never sent automatically.
 
 ### 2. GitHub Issues (public)

@@ -23,7 +23,7 @@ Nothing is sent without your action.
 2. Choose how to send: email (private — a Gmail draft in your browser, or your email app) or a GitHub issue (public).
 3. The window only opens a draft. You decide whether to send the email or submit the issue.
 
-When you open a GitHub draft or a Gmail draft in your browser, the title and report text are placed in the link, so they reach GitHub or Google as soon as the page opens, before you submit or send. A GitHub issue becomes public only after you submit it.
+When you open a GitHub draft or a Gmail draft in your browser, the title and report text are placed in the link, so they reach GitHub or Google as soon as the page opens, before you submit or send. A GitHub issue becomes public only after you submit it. If the report is too long for the link, a Gmail draft or your email app gets only the beginning of the report and a GitHub draft gets only the title; the full report is always copied to the clipboard, so you can paste it over the shortened email text or into the GitHub issue.
 
 What a report contains:
 

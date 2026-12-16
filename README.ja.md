@@ -66,7 +66,7 @@ ViewでRhinoのビュー（またはActive viewport）を選び、Display mode�
   - Display：Background、Viewport guides、Axes size、Preview opacity、Frame rate limit
   - Layout：Preview layer（Front・Back）、Position、Startup layout
   - Shortcuts：操作ごとにショートカットキーやキーの組み合わせを割り当てられます。保存したキーに戻すこともできます。`Keep typing in Grasshopper`（既定でON）がONのときは、GHのキャンバスで打った英数字のキーがRhinoのコマンド欄に届きません。
-  - Theme（キャンバスに合わせる・Light・Dark）：Settings右上のボタンで切り替えます。
+  - Theme：Settingsのピンの左にある`Theme`のボタンで、ライトとダークを切り替えます。キャンバスと同じ明るさに戻すと、以後はキャンバスに合わせて自動で切り替わります。
 - **はじめに**：最初の起動でGet startedのチェックリストが開き、見つけにくい右クリックの操作（プレビューのグリップ・枠の辺・ツールバー）を、Show meで実際に動かしながら確認できます。あとから`Yotsumeuo → Get started`で開き直せます。
 
 </details>
@@ -75,6 +75,7 @@ ViewでRhinoのビュー（またはActive viewport）を選び、Display mode�
 
 - **使える環境**：Windows（x64）版のRhino 8 SR38以降
 - **使えない環境**：macOS版のRhino、Rhino 7、Rhino 8 SR37以前（Windowsはx64のみ対応）
+- **Rhino 9**：まだ対応していません（確認中）。
 - **今後の予定**：Rhino 9のGrasshopper 2への対応を検討しています。時期は未定です。
 - **表示の言語**：製品内のメニューや設定画面は英語表記です。
 - **バージョンと価格**：バージョン1.0.1・無料（商用利用可・クローズドソース）。必要なRhinoのライセンスは別途用意してください。
@@ -108,8 +109,8 @@ Yotsumeuoは、利用者が操作しない限り、ネットワークへ情報�
 不具合の報告など環境情報が必要な連絡は、Grasshopperのメニューバーの`Yotsumeuo → Feedback / report a bug…`から送ってください。
 
 - Yotsumeuo・Rhino・Windowsのバージョンと、画面やGPUの基本情報が自動で入ります（GitHubで公開する要望には、バージョン情報だけが入ります）。送る前に`Show all`で全文を確認できます。
-- 送り方は、メール（非公開。Gmailの下書きをブラウザーで開くか、メールアプリで開く）と、GitHubのIssue（公開）から選べます。どちらも下書きを開くだけなので、内容を確認してから送るかどうかを決められます。GitHubの下書きとブラウザーのGmailの下書きは、題名と本文がURLに入るため、ページを開いた時点でGitHubやGoogleに届きます（GitHubで公開されるのは投稿した後です）。詳しくは[PRIVACY.ja.md](./PRIVACY.ja.md)を参照してください。
-- モデル、ファイルの場所、ユーザー名、メールアドレスは入りません。
+- 送り方は、メール（非公開。Gmailの下書きをブラウザーで開くか、メールアプリで開く）と、GitHubのIssue（公開）から選べます。どちらも下書きを開くだけなので、内容を確認してから送るかどうかを決められます。GitHubの下書きとブラウザーのGmailの下書きは、題名と本文がURLに入るため、ページを開いた時点でGitHubやGoogleに届きます（GitHubで公開されるのは投稿した後です）。報告が長くてURLに入りきらない場合、Gmailやメールアプリの下書きには本文の先頭だけ、GitHubの下書きには題名だけが入ります。報告の全文は常にクリップボードにコピーされます。メールでは下書きの本文を貼り付けた全文で置き換え、GitHubでは本文欄に貼り付けてください。詳しくは[PRIVACY.ja.md](./PRIVACY.ja.md)を参照してください。
+- モデル、ファイルの場所、Windowsのユーザー名、メールアドレスが自動で入ることはありません。入力欄に書いた名前（任意）はメールの報告にだけ入り、GitHubのIssueは自分のGitHubのユーザー名で投稿されます。
 - 原因の調査にログが役立つ場合は、`Show all`で開く報告の全文の画面で`Save log…`を押して保存し、自分で添付してください。ログが自動で送られることはありません。
 
 ### 2. このリポジトリのIssues（公開）
