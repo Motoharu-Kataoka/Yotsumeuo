@@ -1,5 +1,19 @@
 # Release notes
 
+## 1.0.2 - YYYY-MM-DD
+
+### Rhino 7 and Rhino 9
+- You can now use Yotsumeuo with Grasshopper 1 in Rhino 7 (SR38 or later) and Rhino 9 on Windows x64. Rhino 8 still needs SR38 or later.
+- This release does not include Grasshopper 2.
+
+### Changes
+- In Get started, you can move the preview during Show me. The guide hides while you drag and reappears at the new location when you release the mouse.
+- In Rhino 9, dark edges could look too light on a transparent background when output gamma was above 1. They now stay closer to their original color.
+
+### Known issues
+- On heavy models in Rhino 8, the screen can take about 0.05–0.1 seconds to update after you drag and release the toolbar.
+- In Rhino 7, the preview can be slower than in Rhino 8 with heavy models.
+
 ## 1.0.1 - 2026-12-14
 
 ### Fixes

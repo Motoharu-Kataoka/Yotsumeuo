@@ -6,7 +6,7 @@
 
 <p align="center">
   A free plug-in that shows a live Rhino view on the Grasshopper canvas.<br>
-  Rhino 8 SR38 or later for Windows (x64) · Install from Package Manager
+  Grasshopper 1 in Rhino 7 (SR38 or later), Rhino 8 (SR38 or later) or Rhino 9 for Windows (x64) · Install from Package Manager
 </p>
 
 <p align="center">
@@ -69,18 +69,17 @@ Move and resize the preview frame, and dock the toolbar to a canvas corner or al
 
 ## Requirements
 
-- **Runs on**: Rhino 8 SR38 or later for Windows (x64)
-- **Not available for**: Rhino for macOS, Rhino 7, or Rhino 8 earlier than SR38 (on Windows, x64 only)
-- **Rhino 9**: Not supported yet. We are checking compatibility.
+- **Runs on**: Grasshopper 1 in Rhino 7 (SR38 or later), Rhino 8 (SR38 or later) or Rhino 9 for Windows (x64). In Rhino 7, the preview can be slower than in Rhino 8 with heavy models.
+- **Not available for**: Rhino for macOS, and Rhino 7 and Rhino 8 earlier than SR38 (on Windows, x64 only)
 - **UI language**: Menus and settings in the plug-in are in English.
-- **Planned**: Support for Grasshopper 2 in Rhino 9 is under consideration. No date yet.
-- **Version and price**: Version 1.0.1, free (obtain any required Rhino license separately; commercial use allowed; closed source)
+- **Planned**: Grasshopper 2 is planned for a later release. There is no release date yet.
+- **Version and price**: Version 1.0.2, free (obtain any required Rhino license separately; commercial use allowed; closed source)
 
 ## How to install
 
 Install from the Rhino Package Manager:
 
-1. Save your work, and update Rhino 8 to SR38 or later if needed (on an earlier Rhino 8, Package Manager may not find Yotsumeuo).
+1. Save your work. If you use Rhino 7 or 8, update it to SR38 or later.
 2. Type `_PackageManager` in the Rhino command line.
 3. Search for `Yotsumeuo`, verify the author (`Motoharu KATAOKA`) and version, and click `Install`.
 4. Restart Rhino after installing.
@@ -90,7 +89,7 @@ For first steps, see the Installation page ([https://yotsumeuo.com/install/](htt
 
 ## How to uninstall
 
-Save your work, open `_PackageManager`, select `yotsumeuo` on the `Installed` tab, click `Uninstall`, and restart Rhino. Your saved settings (`%APPDATA%\Yotsumeuo`) and the WebP encoder cache (`%LOCALAPPDATA%\Yotsumeuo`) stay on the PC. To remove them, close Rhino and delete both folders.
+Save your work, open `_PackageManager`, select Yotsumeuo on the `Installed` tab, click `Uninstall`, and restart Rhino. Your saved settings (`%APPDATA%\Yotsumeuo`) and the WebP encoder cache (`%LOCALAPPDATA%\Yotsumeuo`) stay on the PC. To remove them, close Rhino and delete both folders.
 
 ## Known issues
 

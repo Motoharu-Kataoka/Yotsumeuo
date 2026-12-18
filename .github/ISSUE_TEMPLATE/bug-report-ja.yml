@@ -14,7 +14,7 @@ body:
     attributes:
       label: お使いのYotsumeuoのバージョン
       description: 公開中の最新版ではなく、手元のPCにインストールされているバージョンを書いてください（Package ManagerのInstalledタブ、またはGrasshopperのメニューバーにあるYotsumeuo → Feedback / report a bug…で確認できます）。
-      placeholder: "例：1.0.1"
+      placeholder: "例：1.0.2"
     validations:
       required: true
 
@@ -22,7 +22,7 @@ body:
     id: rhino-version
     attributes:
       label: RhinoのバージョンとSR
-      description: 対応環境はWindows（x64）版のRhino 8 SR38以降です。Rhinoのコマンド欄で_SystemInfoを実行するか、GrasshopperのYotsumeuo → Feedback / report a bug…の画面で確認できます。
+      description: 対応環境はWindows（x64）版のRhino 7（SR38以降）、Rhino 8（SR38以降）、Rhino 9のGrasshopper 1です。Rhinoのコマンド欄で_SystemInfoを実行するか、GrasshopperのYotsumeuo → Feedback / report a bug…の画面で確認できます。
       placeholder: "例：Rhino 8 SR38（8.38.26342）"
     validations:
       required: true

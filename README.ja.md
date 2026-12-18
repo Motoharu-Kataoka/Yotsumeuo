@@ -6,7 +6,7 @@
 
 <p align="center">
   GrasshopperのキャンバスにRhinoのビューを表示する無料のプラグインです。<br>
-  Windows（x64）版のRhino 8 SR38以降・Package Managerから導入
+  Windows（x64）版のRhino 7（SR38以降）、Rhino 8（SR38以降）、Rhino 9のGrasshopper 1・Package Managerから導入
 </p>
 
 <p align="center">
@@ -73,18 +73,17 @@ ViewでRhinoのビュー（またはActive viewport）を選び、Display mode�
 
 ## 対応環境
 
-- **使える環境**：Windows（x64）版のRhino 8 SR38以降
-- **使えない環境**：macOS版のRhino、Rhino 7、Rhino 8 SR37以前（Windowsはx64のみ対応）
-- **Rhino 9**：まだ対応していません（確認中）。
-- **今後の予定**：Rhino 9のGrasshopper 2への対応を検討しています。時期は未定です。
+- **使える環境**：Windows（x64）版のRhino 7（SR38以降）、Rhino 8（SR38以降）、Rhino 9のGrasshopper 1。Rhino 7では、重いモデルのプレビューがRhino 8より遅くなることがあります。
+- **使えない環境**：macOS版のRhino、SR37以前のRhino 7・Rhino 8（Windowsはx64のみ対応）
+- **今後の予定**：Grasshopper 2には今後の版で対応する予定です。時期は未定です。
 - **表示の言語**：製品内のメニューや設定画面は英語表記です。
-- **バージョンと価格**：バージョン1.0.1・無料（商用利用可・クローズドソース）。必要なRhinoのライセンスは別途用意してください。
+- **バージョンと価格**：バージョン1.0.2・無料（商用利用可・クローズドソース）。必要なRhinoのライセンスは別途用意してください。
 
 ## インストール方法
 
 RhinoのPackage Managerからインストールします。
 
-1. 作業を保存し、必要に応じてRhino 8をSR38以降に更新します（SR37以前のRhino 8では、Package ManagerでYotsumeuoが見つからないことがあります）。
+1. 作業を保存します。Rhino 7か8をお使いの場合は、SR38以降に更新してください。
 2. Rhinoのコマンド欄に`_PackageManager`と入力します。
 3. `Yotsumeuo`を検索し、作者（Motoharu KATAOKA）とバージョンを確認して`Install`を押します。
 4. インストール後、Rhinoを再起動します。
@@ -94,7 +93,7 @@ RhinoのPackage Managerからインストールします。
 
 ## アンインストール方法
 
-作業を保存してRhinoの`_PackageManager`を開き、`Installed`タブで`yotsumeuo`を選んで`Uninstall`を押し、Rhinoを再起動します。設定（`%APPDATA%\Yotsumeuo`）と、WebPの書き出しに使うキャッシュ（`%LOCALAPPDATA%\Yotsumeuo`）はPCに残ります。消すときは、Rhinoを閉じてから両方のフォルダーを削除してください。
+作業を保存してRhinoの`_PackageManager`を開き、`Installed`タブでYotsumeuoを選んで`Uninstall`を押し、Rhinoを再起動します。設定（`%APPDATA%\Yotsumeuo`）と、WebPの書き出しに使うキャッシュ（`%LOCALAPPDATA%\Yotsumeuo`）はPCに残ります。消すときは、Rhinoを閉じてから両方のフォルダーを削除してください。
 
 ## 既知の問題
 
