@@ -76,7 +76,7 @@ ViewでRhinoのビュー（またはActive viewport）を選び、Display mode�
 - **使える環境**：Windows（x64）版のRhino 7（SR38以降）、Rhino 8（SR38以降）、Rhino 9のGrasshopper 1。Rhino 7では、重いモデルのプレビューがRhino 8より遅くなることがあります。
 - **使えない環境**：macOS版のRhino、SR37以前のRhino 7・Rhino 8（Windowsはx64のみ対応）
 - **表示の言語**：製品内のメニューや設定画面は英語表記です。
-- **Grasshopper 2**：Grasshopper 2には今後の版で対応する予定です。時期は未定です。
+- **Grasshopper 2**：今後の版で対応する予定です。時期は未定です。
 - **バージョンと価格**：バージョン1.0.2・無料（商用利用可・ソースコードは非公開）。必要なRhinoのライセンスは別途用意してください。
 
 ## インストール方法
