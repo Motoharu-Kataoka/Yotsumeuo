@@ -70,20 +70,20 @@ Move and resize the preview frame, and dock the toolbar to a canvas corner or al
 ## Requirements
 
 - **Runs on**: Grasshopper 1 in Rhino 7 (SR38 or later), Rhino 8 (SR38 or later) or Rhino 9 for Windows (x64). In Rhino 7, the preview can be slower than in Rhino 8 with heavy models.
-- **Not available for**: Rhino for macOS, and Rhino 7 and Rhino 8 earlier than SR38 (on Windows, x64 only)
+- **Not available for**: Rhino for macOS, or Rhino 7 or 8 earlier than SR38 (on Windows, x64 only)
 - **UI language**: Menus and settings in the plug-in are in English.
-- **Planned**: Grasshopper 2 is planned for a later release. There is no release date yet.
-- **Version and price**: Version 1.0.2, free (obtain any required Rhino license separately; commercial use allowed; closed source)
+- **Grasshopper 2**: Planned for a later release. There is no release date yet.
+- **Version and price**: Version 1.0.2, free (obtain any required Rhino license separately; commercial use allowed; the source is not public)
 
 ## How to install
 
 Install from the Rhino Package Manager:
 
 1. Save your work. If you use Rhino 7 or 8, update it to SR38 or later.
-2. Type `_PackageManager` in the Rhino command line.
+2. In the version of Rhino you want to use, type `_PackageManager` in the command line.
 3. Search for `Yotsumeuo`, verify the author (`Motoharu KATAOKA`) and version, and click `Install`.
 4. Restart Rhino after installing.
-5. Open Grasshopper and check that one `Yotsumeuo` menu and one toolbar appear and the preview shows on the canvas. Unless you saved a layout, Navigate is on at every launch and the preview sits in front of Grasshopper components (`Front`).
+5. Open Grasshopper 1 and check that one `Yotsumeuo` menu and one toolbar appear and the preview shows on the canvas. Unless you saved a layout, Navigate is on at every launch and the preview sits in front of Grasshopper components (`Front`).
 
 For first steps, see the Installation page ([https://yotsumeuo.com/install/](https://yotsumeuo.com/install/)) or `QUICK_START_EN.txt`, which is included in the installed plug-in package. Yotsumeuo is also listed on Food4Rhino: [https://www.food4rhino.com/en/app/yotsumeuo](https://www.food4rhino.com/en/app/yotsumeuo).
 

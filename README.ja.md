@@ -75,19 +75,19 @@ ViewでRhinoのビュー（またはActive viewport）を選び、Display mode�
 
 - **使える環境**：Windows（x64）版のRhino 7（SR38以降）、Rhino 8（SR38以降）、Rhino 9のGrasshopper 1。Rhino 7では、重いモデルのプレビューがRhino 8より遅くなることがあります。
 - **使えない環境**：macOS版のRhino、SR37以前のRhino 7・Rhino 8（Windowsはx64のみ対応）
-- **今後の予定**：Grasshopper 2には今後の版で対応する予定です。時期は未定です。
 - **表示の言語**：製品内のメニューや設定画面は英語表記です。
-- **バージョンと価格**：バージョン1.0.2・無料（商用利用可・クローズドソース）。必要なRhinoのライセンスは別途用意してください。
+- **今後の予定**：Grasshopper 2には今後の版で対応する予定です。時期は未定です。
+- **バージョンと価格**：バージョン1.0.2・無料（商用利用可・ソースコードは非公開）。必要なRhinoのライセンスは別途用意してください。
 
 ## インストール方法
 
 RhinoのPackage Managerからインストールします。
 
 1. 作業を保存します。Rhino 7か8をお使いの場合は、SR38以降に更新してください。
-2. Rhinoのコマンド欄に`_PackageManager`と入力します。
+2. 使いたい版のRhinoのコマンド欄に`_PackageManager`と入力します。
 3. `Yotsumeuo`を検索し、作者（Motoharu KATAOKA）とバージョンを確認して`Install`を押します。
 4. インストール後、Rhinoを再起動します。
-5. Grasshopperを開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはGrasshopperのコンポーネントより手前（Front）に表示されます。
+5. Grasshopper 1を開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはGrasshopperのコンポーネントより手前（Front）に表示されます。
 
 最初の操作は、公式サイトの「導入」（[https://yotsumeuo.com/ja/install/](https://yotsumeuo.com/ja/install/)）と、インストールした製品に同梱の`QUICK_START_JA.txt`を参照してください。YotsumeuoはFood4Rhinoにも掲載しています（[https://www.food4rhino.com/en/app/yotsumeuo](https://www.food4rhino.com/en/app/yotsumeuo)）。
 
