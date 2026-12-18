@@ -84,7 +84,7 @@ ViewでRhinoのビュー（またはActive viewport）を選び、Display mode�
 RhinoのPackage Managerからインストールします。
 
 1. 作業を保存します。Rhino 7か8をお使いの場合は、SR38以降に更新してください。
-2. 使いたい版のRhinoのコマンド欄に`_PackageManager`と入力します。
+2. 使いたい版のRhinoのコマンド欄に`_PackageManager`と入力します。Package Managerが、お使いのRhinoに合う版を選びます。
 3. `Yotsumeuo`を検索し、作者（Motoharu KATAOKA）とバージョンを確認して`Install`を押します。
 4. インストール後、Rhinoを再起動します。
 5. Grasshopper 1を開き、`Yotsumeuo`メニューとツールバーが1つずつと、キャンバス上のプレビューが表示されることを確認します。保存した配置がないときは、起動のたびにNavigateがONで、プレビューはGrasshopperのコンポーネントより手前（Front）に表示されます。

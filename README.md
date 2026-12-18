@@ -80,7 +80,7 @@ Move and resize the preview frame, and dock the toolbar to a canvas corner or al
 Install from the Rhino Package Manager:
 
 1. Save your work. If you use Rhino 7 or 8, update it to SR38 or later.
-2. In the version of Rhino you want to use, type `_PackageManager` in the command line.
+2. In the version of Rhino you want to use, type `_PackageManager` in the command line. Package Manager picks the right build for your Rhino.
 3. Search for `Yotsumeuo`, verify the author (`Motoharu KATAOKA`) and version, and click `Install`.
 4. Restart Rhino after installing.
 5. Open Grasshopper 1 and check that one `Yotsumeuo` menu and one toolbar appear and the preview shows on the canvas. Unless you saved a layout, Navigate is on at every launch and the preview sits in front of Grasshopper components (`Front`).
