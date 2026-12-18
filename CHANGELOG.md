@@ -1,6 +1,6 @@
 # Release notes
 
-## 1.0.2 - YYYY-MM-DD
+## 1.0.2 - 2026-12-18
 
 ### Rhino 7 and Rhino 9
 - You can now use Yotsumeuo with Grasshopper 1 in Rhino 7 (SR38 or later) and Rhino 9 on Windows x64. Rhino 8 still needs SR38 or later.
@@ -13,6 +13,7 @@
 ### Known issues
 - On heavy models in Rhino 8, the screen can take about 0.05–0.1 seconds to update after you drag and release the toolbar.
 - In Rhino 7, the preview can be slower than in Rhino 8 with heavy models.
+- In Rhino 7, Gumball in the preview works only with objects in model space.
 
 ## 1.0.1 - 2026-12-14
 
