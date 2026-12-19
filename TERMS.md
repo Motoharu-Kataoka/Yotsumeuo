@@ -1,8 +1,8 @@
 # Yotsumeuo Terms of use / 利用条件
 
-This is the same text as `LICENSE.txt` in the Yotsumeuo package (version 1.0.2).
+These are the latest terms. Clause 10 (Information sent) was updated after the 1.0.2 release with a more detailed explanation. The rest of the text is the same as `LICENSE.txt` in the 1.0.2 package, which still covers version 1.0.2.
 
-本文は、Yotsumeuoのパッケージに同梱の`LICENSE.txt`（バージョン1.0.2）と同じです。
+本文は最新の利用条件です。バージョン1.0.2の公開後に、第10条（送られる情報）の説明をより詳しくしました。ほかの文は、1.0.2のパッケージに同梱の`LICENSE.txt`と同じです。バージョン1.0.2には、同梱の`LICENSE.txt`が引き続き適用されます。
 
 Yotsumeuo 利用条件
 
